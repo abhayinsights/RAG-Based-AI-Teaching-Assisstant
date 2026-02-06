@@ -1,7 +1,8 @@
 # RAG-Based-AI-Teaching-Assisstant
 An intelligent RAG (Retrieval-Augmented Generation) based AI Teaching Assistant that converts educational videos into searchable knowledge and answers user questions using LLM-powered contextual retrieval.
 This project automates the pipeline from video → audio → text → embeddings → semantic search → LLM response, enabling learners to query lecture content in natural language and receive accurate, context-aware explanations.
-Tech Stack
+
+#Tech Stack
 Python, Pandas, Numpy, OpenAI Whisper, FFmpeg, Ollama– bge-m3, Joblib, Cosine Similarity, Scikit-learn, LLM
 
 # How to use this RAG AI Teaching assistant on your own data
